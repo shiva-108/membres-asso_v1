@@ -1,0 +1,15 @@
+membres-asso_v1/
+├── membres-asso_v1.php
+├── admin/
+│   ├── class-membres-asso-admin.php
+│   └── partials/
+│       ├── membres-asso-dashboard.php
+│       └── membres-asso-single.php
+├── includes/
+│   ├── class-membres-asso-cpt.php
+│   ├── class-membres-asso-db.php
+│   ├── class-membres-asso-roles.php
+│   └── class-membres-asso-utils.php
+└── assets/
+    └── css/
+        └── admin.css
